@@ -1,4 +1,4 @@
-# TANK DCS Tank Level Control Loop & HMI
+# DCS Tank Level Control Loop & HMI
 
 A complete Distributed Control System (DCS) project built on the **Schneider Electric Foxboro I/A Series** platform, covering the full lifecycle of an industrial control application: control strategy configuration, live deployment, and static-to-dynamic HMI development.
 
